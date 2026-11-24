@@ -38,7 +38,7 @@
 
                     'boton' => 'Ir a actualizar mis datos',
 
-                    'url' => 'https://ucompensar2.my.site.com/estudiantes/s/',
+                    'url' => 'https://ucompensar.edu.co/soporte-crm/',
                 ],
 
                 [
@@ -60,7 +60,7 @@
 
                     'boton' => 'Ir a solicitar un retiro',
 
-                    'url' => 'https://ucompensar2.my.site.com/estudiantes/s/',
+                    'url' => 'https://ucompensar.edu.co/soporte-crm/',
                 ],
 
                 [
@@ -104,7 +104,7 @@
 
                     'boton' => 'Radicar mi solicitud',
 
-                    'url' => 'https://ucompensar2.my.site.com/estudiantes/s/',
+                    'url' => 'https://ucompensar.edu.co/soporte-crm/',
                 ],
 
                 [

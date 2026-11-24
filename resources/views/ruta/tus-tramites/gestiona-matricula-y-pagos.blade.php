@@ -215,7 +215,7 @@
                             </div>
                             <br>
                             <div class="flex flex-col sm:flex-row gap-4">
-                                <flux:button href="https://ucompensar2.my.site.com/estudiantes/s/ " target="_blank"
+                                <flux:button href="https://ucompensar.edu.co/soporte-crm/ " target="_blank"
                                     rel="noopener noreferrer" icon="cursor-arrow-ripple" variant="filled"
                                     class="!bg-[#7C3AED] !text-white
                                         hover:!bg-[#362651]
