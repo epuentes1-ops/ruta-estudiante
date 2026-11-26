@@ -197,7 +197,7 @@
 
                             <div class="flex flex-col sm:flex-row gap-4">
 
-                                <flux:button href="https://crai.ucompensar.edu.co/cgi-bin/koha/pages.pl?p=servicios"
+                                <flux:button href="https://crai.ucompensar.edu.co/cgi-bin/koha/opac-page.pl?page_id=28"
                                     target="_blank" rel="noopener noreferrer" icon="rectangle-group" variant="filled"
                                     class="!bg-[#7C3AED] !text-white
                                         hover:!bg-[#362651]
@@ -209,7 +209,7 @@
                             </div>
                             <br>
                             <div class="flex flex-col sm:flex-row gap-4">
-                                <flux:button href="https://crai.ucompensar.edu.co/cgi-bin/koha/pages.pl?p=recursos"
+                                <flux:button href="https://crai.ucompensar.edu.co/cgi-bin/koha/opac-page.pl?page_id=33"
                                     target="_blank" rel="noopener noreferrer" icon="document-magnifying-glass" variant="filled"
                                     class="!bg-[#7C3AED] !text-white
                                         hover:!bg-[#362651]

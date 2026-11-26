@@ -40,7 +40,7 @@
 
                     'boton' => 'Ir a la ruta de formación',
 
-                    'url' => 'https://crai.ucompensar.edu.co/cgi-bin/koha/pages.pl?p=servicios',
+                    'url' => 'https://crai.ucompensar.edu.co/cgi-bin/koha/opac-page.pl?page_id=28',
 
                     'tamano' => 'md:col-span-7',
                 ],
@@ -83,7 +83,7 @@
 
                     'boton' => 'Ir a las revistas digitales',
 
-                    'url' => 'https://crai.ucompensar.edu.co/cgi-bin/koha/pages.pl?p=revistas',
+                    'url' => 'https://crai.ucompensar.edu.co/cgi-bin/koha/opac-page.pl?page_id=31',
 
                     'tamano' => 'md:col-span-4',
                 ],
