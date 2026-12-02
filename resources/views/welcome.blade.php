@@ -14,16 +14,17 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
 
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BMTBKZVM1Q"></script>
-<script>
-    window.dataLayer = window.dataLayer || [];
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BMTBKZVM1Q"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
 
-    function gtag() {
-        dataLayer.push(arguments);
-    }
-    gtag('js', new Date());
-    gtag('config', 'G-BMTBKZVM1Q');
-</script>
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-BMTBKZVM1Q');
+    </script>
+    <meta name="msvalidate.01" content="8F64FAA2492E7FB5A38080B3D58C8C80" />
 
 </head>
 
@@ -44,21 +45,17 @@
                 style="background-color: rgba(255, 255, 255, 0.6);">
 
                 <!-- Logo vertical -->
-                <img src="{{ asset('images/logos_1/logo_horizontalnuevo.png') }}" 
-                     alt="Logo" 
-                     class="img-fluid mb-3"
-                     style="max-width: 200px; width: 120%; height: auto;">
+                <img src="{{ asset('images/logos_1/logo_horizontalnuevo.png') }}" alt="Logo" class="img-fluid mb-3"
+                    style="max-width: 200px; width: 120%; height: auto;">
 
                 <!-- Título -->
                 <h2 class="fw-semibold mb-3">Bienvenidos a</h2>
 
                 <!-- Logo principal -->
-                <img src="{{ asset('images/logos_1/LogoRutaE.svg') }}" 
-                     alt="Logo2" 
-                     class="img-fluid mb-4"
-                     style="max-width: 250px; width: 90%; height: auto;">
+                <img src="{{ asset('images/logos_1/LogoRutaE.svg') }}" alt="Logo2" class="img-fluid mb-4"
+                    style="max-width: 250px; width: 90%; height: auto;">
 
-                     
+
                 <!-- Botones -->
                 <div class="w-100" style="max-width: 300px;">
                     @if (Route::has('login'))

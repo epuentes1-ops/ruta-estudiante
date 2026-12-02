@@ -58,7 +58,7 @@
 {{-- <elevenlabs-convai agent-id="agent_6601m00gjdk8f1es742a9hkxq115"></elevenlabs-convai>
 <script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script> --}}
 
-<meta name="msvalidate.01" content="8F64FAA2492E7FB5A38080B3D58C8C80" />
+
 
 @vite(['resources/css/app.css', 'resources/js/app.js'])
 @fluxAppearance
