@@ -241,7 +241,8 @@
                     <img src="https://ucompensar.edu.co/wp-content/uploads/2025/10/1075680.webp"
                         alt="Certificación NTC 5581">
                 </a>
-                <a >
+                <a href="https://ucompensar.edu.co/pdf/documentos/QM-certificate.pdf"
+                    target="_blank">
                     <img src="https://ucompensar.edu.co/wp-content/uploads/2026/09/quality-matters.webp"
                         alt="Certificación QM">
                 </a>
@@ -273,7 +274,7 @@
             <ul class="important-links">
                 <li><a href="https://ucompensar.edu.co/documentos-de-interes/" target="_blank">Documentos de Interés</a>
                 </li>
-                <li><a href="https://recurso.ucompensar.edu.co/Servicio/saleForceWebToCase/src/PQRSF.html"
+                <li><a href="https://recurso.ucompensar.edu.co/hubspot/pqrsf.html?_gl=1*14eo6li*_gcl_au*MzEwMTg4NzI3LjE3OTAxMjc4OTI.*_ga*NjI5NDM4ODA2LjE3NjU5NzQxODQ.*_ga_XGQ6YMBJF1*czE3OTYyMjI2MjgkbzMxMyRnMSR0MTc5NjIyMjgxMiRqNTckbDAkaDA."
                         target="_blank">Radica tus PQR</a></li>
                 <li><a href="https://ucompensar.edu.co/regimen-tributario-especial/" target="_blank">Régimen Tributario
                         Especial</a></li>
